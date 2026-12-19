@@ -1,7 +1,7 @@
 {
   "schema_version": "v1",
-  "generated_at_utc": "2026-12-12T03:00:14Z",
-  "data_through": "2026-12-10",
+  "generated_at_utc": "2026-12-19T06:33:33Z",
+  "data_through": "2026-12-17",
   "yfinance_version": "1.8.0",
   "files": [
     "checks.json",
