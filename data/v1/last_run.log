@@ -19,56 +19,56 @@ Downloading market data
   NIFTY        NIFTYBEES.NS     from 2009-01-02
   ACWI         ACWI             from 2008-03-28
   AGG          AGG              from 2003-09-29
-Common window 2019-12-30 to 2026-12-17, 1725 sessions
+Common window 2019-12-30 to 2026-12-24, 1728 sessions
 /home/runner/work/wealth-command-center/wealth-command-center/pipeline/build_data.py:168: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
   rf_recent = panel["RF"].loc[panel.index[-1] - pd.Timedelta(days=cfg.ANNUAL_RF_LOOKBACK_DAYS):]
 PASS  ORP weights sum to one: sum=1.0000000000
 PASS  MVP weights sum to one: sum=1.0000000000
 PASS  Frontier weights sum to one: worst error=2.22e-16
-PASS  Weights respect long-only bounds and caps: min=0.00e+00, largest cap excess=1.57e-15
-PASS  Frontier is upward sloping and concave: min second difference of volatility=2.05e-05
+PASS  Weights respect long-only bounds and caps: min=0.00e+00, largest cap excess=1.80e-16
+PASS  Frontier is upward sloping and concave: min second difference of volatility=2.07e-05
 PASS  MVP is the lowest-risk frontier point: MVP vol=0.0386
-PASS  Tangency Sharpe beats every frontier point: ORP=0.7146, best point=0.7143
-PASS  Risk-free rate is plausible: rf=0.0653
-PASS  ORP earns a premium over risk-free: E=0.1189
+PASS  Tangency Sharpe beats every frontier point: ORP=0.7070, best point=0.7069
+PASS  Risk-free rate is plausible: rf=0.0652
+PASS  ORP earns a premium over risk-free: E=0.1179
 PASS  Covariance matrix is positive definite: smallest eigenvalue=1.00e-03
-PASS  orp 95% VaR sign, order and size: VaR/daily vol=1.36, CVaR=0.0114
-PASS  orp 99% VaR sign, order and size: VaR/daily vol=2.51, CVaR=0.0215
-PASS  orp performance ratios plausible: Sharpe=1.27, Sortino=1.80, beta=0.33
-PASS  orp drawdown is negative: MDD=-0.1386
+PASS  orp 95% VaR sign, order and size: VaR/daily vol=1.31, CVaR=0.0113
+PASS  orp 99% VaR sign, order and size: VaR/daily vol=2.48, CVaR=0.0213
+PASS  orp performance ratios plausible: Sharpe=1.27, Sortino=1.81, beta=0.32
+PASS  orp drawdown is negative: MDD=-0.1380
 PASS  mvp 95% VaR sign, order and size: VaR/daily vol=1.32, CVaR=0.0059
 PASS  mvp 99% VaR sign, order and size: VaR/daily vol=2.49, CVaR=0.0108
-PASS  mvp performance ratios plausible: Sharpe=0.55, Sortino=0.76, beta=0.12
+PASS  mvp performance ratios plausible: Sharpe=0.54, Sortino=0.76, beta=0.12
 PASS  mvp drawdown is negative: MDD=-0.0640
-PASS  A2 95% VaR sign, order and size: VaR/daily vol=1.26, CVaR=0.0182
-PASS  A2 99% VaR sign, order and size: VaR/daily vol=2.59, CVaR=0.0355
-PASS  A2 performance ratios plausible: Sharpe=1.18, Sortino=1.65, beta=0.59
-PASS  A2 drawdown is negative: MDD=-0.2627
-PASS  A4 95% VaR sign, order and size: VaR/daily vol=1.27, CVaR=0.0173
-PASS  A4 99% VaR sign, order and size: VaR/daily vol=2.62, CVaR=0.0337
-PASS  A4 performance ratios plausible: Sharpe=1.19, Sortino=1.65, beta=0.58
-PASS  A4 drawdown is negative: MDD=-0.2481
-PASS  A6 95% VaR sign, order and size: VaR/daily vol=1.31, CVaR=0.0140
-PASS  A6 99% VaR sign, order and size: VaR/daily vol=2.52, CVaR=0.0267
-PASS  A6 performance ratios plausible: Sharpe=1.25, Sortino=1.75, beta=0.44
-PASS  A6 drawdown is negative: MDD=-0.1841
-PASS  A8 95% VaR sign, order and size: VaR/daily vol=1.35, CVaR=0.0121
-PASS  A8 99% VaR sign, order and size: VaR/daily vol=2.53, CVaR=0.0229
-PASS  A8 performance ratios plausible: Sharpe=1.26, Sortino=1.79, beta=0.36
-PASS  A8 drawdown is negative: MDD=-0.1505
-PASS  A14 95% VaR sign, order and size: VaR/daily vol=1.34, CVaR=0.0077
-PASS  A14 99% VaR sign, order and size: VaR/daily vol=2.49, CVaR=0.0146
-PASS  A14 performance ratios plausible: Sharpe=1.26, Sortino=1.80, beta=0.22
-PASS  A14 drawdown is negative: MDD=-0.0955
+PASS  A2 95% VaR sign, order and size: VaR/daily vol=1.28, CVaR=0.0181
+PASS  A2 99% VaR sign, order and size: VaR/daily vol=2.62, CVaR=0.0353
+PASS  A2 performance ratios plausible: Sharpe=1.18, Sortino=1.64, beta=0.59
+PASS  A2 drawdown is negative: MDD=-0.2597
+PASS  A4 95% VaR sign, order and size: VaR/daily vol=1.29, CVaR=0.0174
+PASS  A4 99% VaR sign, order and size: VaR/daily vol=2.63, CVaR=0.0339
+PASS  A4 performance ratios plausible: Sharpe=1.19, Sortino=1.66, beta=0.56
+PASS  A4 drawdown is negative: MDD=-0.2485
+PASS  A6 95% VaR sign, order and size: VaR/daily vol=1.30, CVaR=0.0140
+PASS  A6 99% VaR sign, order and size: VaR/daily vol=2.47, CVaR=0.0269
+PASS  A6 performance ratios plausible: Sharpe=1.25, Sortino=1.76, beta=0.43
+PASS  A6 drawdown is negative: MDD=-0.1855
+PASS  A8 95% VaR sign, order and size: VaR/daily vol=1.30, CVaR=0.0121
+PASS  A8 99% VaR sign, order and size: VaR/daily vol=2.48, CVaR=0.0231
+PASS  A8 performance ratios plausible: Sharpe=1.27, Sortino=1.79, beta=0.35
+PASS  A8 drawdown is negative: MDD=-0.1521
+PASS  A14 95% VaR sign, order and size: VaR/daily vol=1.28, CVaR=0.0076
+PASS  A14 99% VaR sign, order and size: VaR/daily vol=2.46, CVaR=0.0144
+PASS  A14 performance ratios plausible: Sharpe=1.27, Sortino=1.81, beta=0.22
+PASS  A14 drawdown is negative: MDD=-0.0946
 PASS  benchmark 95% VaR sign, order and size: VaR/daily vol=1.44, CVaR=0.0239
 PASS  benchmark 99% VaR sign, order and size: VaR/daily vol=2.88, CVaR=0.0424
-PASS  benchmark performance ratios plausible: Sharpe=0.48, Sortino=0.65, beta=1.00
+PASS  benchmark performance ratios plausible: Sharpe=0.46, Sortino=0.63, beta=1.00
 PASS  benchmark drawdown is negative: MDD=-0.3634
 PASS  Client portfolios sum to one: sums=[1.0, 1.0, 1.0, 1.0, 1.0]
-PASS  Higher risk aversion never raises risk: vols=[0.1286, 0.1201, 0.0938, 0.0797, 0.051]
-PASS  Risk aversion changes the portfolio: highest vol 0.1286, lowest vol 0.0510
-PASS  Client Brinson effects sum to active return: residual=4.44e-16
-PASS  Brinson effects sum to active return: residual=2.66e-15
+PASS  Higher risk aversion never raises risk: vols=[0.1262, 0.121, 0.0948, 0.0806, 0.0505]
+PASS  Risk aversion changes the portfolio: highest vol 0.1262, lowest vol 0.0505
+PASS  Client Brinson effects sum to active return: residual=-2.44e-15
+PASS  Brinson effects sum to active return: residual=-1.55e-15
 PASS  2008 Global Financial Crisis is a real drawdown: Nifty -59.9% from 2008-01-08 to 2008-10-27
 PASS  2020 COVID Crash is a real drawdown: Nifty -38.4% from 2020-01-14 to 2020-03-23
 Wrote 8 files to /home/runner/work/wealth-command-center/wealth-command-center/data/v1
